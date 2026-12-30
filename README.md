@@ -10,6 +10,12 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/ARVV-source/terreverte-encore/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/ARVV-source/terreverte-encore?style=flat-square&color=f0a45d"></a>
+  <img alt="Linux and Windows" src="https://img.shields.io/badge/Linux-Windows-f0a45d?style=flat-square">
+  <a href="LICENSE"><img alt="License: GPL-3.0" src="https://img.shields.io/badge/license-GPL--3.0-f0a45d?style=flat-square"></a>
+</p>
+
+<p align="center">
   <a href="https://github.com/ARVV-source/terreverte-encore/releases/latest"><b>⬇ Download</b></a> ·
   <a href="README.es.md">Leer en español</a>
 </p>
@@ -66,6 +72,10 @@ Encore ships as an **AppImage**: a single file that runs on most distributions (
 3. Double-click it, or run `./Encore-*.AppImage`.
 
 ## First launch
+
+<p align="center">
+  <img src="screenshots/welcome.png" width="460" alt="The welcome window, with the button to sign in">
+</p>
 
 1. Encore shows **"Preparing player…"** while it downloads the DRM component. This takes a few seconds, and only the first time. On Linux, Encore may restart itself once at this step; that's expected.
 2. Click **Sign in** and log in with your Apple Account, as you would on the website.
